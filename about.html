@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Aditya Bhujbal | Luxury Interior Designer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #fff;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #8B7355;
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #8B7355;
+        }
+
+        .page-title {
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 42px;
+            color: #2c2c2c;
+        }
+
+        .content {
+            padding: 80px 0;
+        }
+
+        .about-section {
+            margin-bottom: 60px;
+        }
+
+        .about-section h2 {
+            font-size: 32px;
+            color: #2c2c2c;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .profile-image {
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .profile-text h3 {
+            font-size: 28px;
+            color: #8B7355;
+            margin-bottom: 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .stat-box {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-box h3 {
+            font-size: 36px;
+            color: #8B7355;
+            margin-bottom: 10px;
+        }
+
+        .stat-box p {
+            color: #666;
+        }
+
+        .expertise {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .expertise-item {
+            background: white;
+            padding: 25px;
+            border-left: 4px solid #8B7355;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .expertise-item h4 {
+            color: #8B7355;
+            margin-bottom: 10px;
+        }
+
+        .expertise-item p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            color: #8B7355;
+        }
+
+        @media (max-width: 768px) {
+            .profile {
+                grid-template-columns: 1fr;
+            }
+
+            .page-title h1 {
+                font-size: 28px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Aditya Bhujbal</a>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <div class="container">
+            <h1>About Aditya Bhujbal</h1>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="content">
+        <div class="container">
+            <!-- Profile Section -->
+            <div class="profile">
+                <div class="profile-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop" alt="Aditya Bhujbal">
+                </div>
+                <div class="profile-text">
+                    <h3>Hello, I'm Aditya Bhujbal</h3>
+                    <p>With over 20 years of dedicated experience in interior design, I have established myself as a trusted name in creating luxurious, functional, and aesthetically stunning spaces. My journey in design has been driven by a passion for transforming visions into reality.</p>
+                    <p>Every project I undertake is a reflection of my commitment to excellence, attention to detail, and understanding of my clients' unique needs and aspirations.</p>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>20+</h3>
+                    <p>Years of Experience</p>
+                </div>
+                <div class="stat-box">
+                    <h3>5000+</h3>
+                    <p>Google Reviews</p>
+                </div>
+                <div class="stat-box">
+                    <h3>500+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="about-section">
+                <h2>My Design Philosophy</h2>
+                <p>I believe that great interior design is not just about aesthetics; it's about creating spaces that enhance the way people live. Every room tells a story, and my role is to help you tell yours through thoughtful design choices.</p>
+                <p>My approach combines contemporary design trends with timeless elegance, ensuring that your space remains beautiful and functional for years to come. I work closely with each client to understand their lifestyle, preferences, and budget, translating these into cohesive design solutions.</p>
+            </div>
+
+            <!-- Expertise -->
+            <div class="about-section">
+                <h2>Areas of Expertise</h2>
+                <div class="expertise">
+                    <div class="expertise-item">
+                        <h4>Residential Design</h4>
+                        <p>Creating beautiful homes that reflect your personality and lifestyle, from modern apartments to luxury villas.</p>
+                    </div>
+                    <div class="expertise-item">
+                        <h4>Commercial Spaces</h4>
+                        <p>Designing professional environments that enhance productivity and create lasting impressions on clients.</p>
+                    </div>
+                    <div class="expertise-item">
+                        <h4>Luxury Interiors</h4>
+                        <p>Specializing in high-end design with premium materials, finishes, and bespoke solutions.</p>
+                    </div>
+                    <div class="expertise-item">
+                        <h4>Space Planning</h4>
+                        <p>Optimizing layouts to maximize functionality while maintaining aesthetic appeal.</p>
+                    </div>
+                    <div class="expertise-item">
+                        <h4>Color & Material Selection</h4>
+                        <p>Expert guidance in choosing colors, textures, and materials that work harmoniously together.</p>
+                    </div>
+                    <div class="expertise-item">
+                        <h4>Project Management</h4>
+                        <p>Overseeing every detail from concept to completion, ensuring timely and quality delivery.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process -->
+            <div class="about-section">
+                <h2>My Process</h2>
+                <p><strong>1. Consultation:</strong> I begin with an in-depth consultation to understand your vision, needs, and budget.</p>
+                <p><strong>2. Concept Development:</strong> I create mood boards, sketches, and 3D visualizations to bring your ideas to life.</p>
+                <p><strong>3. Design Refinement:</strong> Based on your feedback, I refine the design to perfection.</p>
+                <p><strong>4. Execution:</strong> I manage the entire implementation process, coordinating with contractors and suppliers.</p>
+                <p><strong>5. Final Touches:</strong> The space is styled and perfected to create the ultimate result.</p>
+            </div>
+
+            <!-- Why Choose -->
+            <div class="about-section">
+                <h2>Why Choose Me?</h2>
+                <p>✓ 20+ years of proven experience in interior design</p>
+                <p>✓ 5000+ satisfied clients with excellent Google reviews</p>
+                <p>✓ Personalized approach to every project</p>
+                <p>✓ Attention to detail and quality craftsmanship</p>
+                <p>✓ On-time and on-budget project delivery</p>
+                <p>✓ Professional project management and coordination</p>
+                <p>✓ Latest design trends combined with timeless elegance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Aditya Bhujbal | Luxury Interior Designer</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
